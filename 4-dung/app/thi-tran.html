@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#8CC665">
+<title>Thị Trấn Hello</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="thi-tran/tt.css?v=20261113a">
+</head>
+<body>
+<div id="khung">
+  <div id="the-gioi">
+    <div id="nen"></div>
+    <div id="lop-bong"></div>
+    <div id="lop-vat"></div>
+  </div>
+</div>
+<div id="lop-tren"></div>
+
+<div class="hud" id="hud-trai" hidden>
+  <div class="the-be"><div class="mat"></div><b id="hud-ten"></b><span class="sao" id="hud-sao">⭐ 0</span></div>
+</div>
+<div class="hud" id="hud-phai" hidden>
+  <button class="nut-tron" id="nut-so-tu" title="Từ đã nhặt">📒<span class="so">0</span></button>
+  <button class="nut-tron" id="nut-tq" title="Xem cả thị trấn">🗺️</button>
+  <a class="nut-tron" href="index.html" title="Về trang chính" style="text-decoration:none">🏠</a>
+</div>
+<div id="viec" hidden></div>
+<div id="mui-ten" hidden><div class="vong"></div><div class="nhon"></div></div>
+<button id="nut-viec" hidden></button>
+<div id="lua" hidden></div>
+
+<div class="phu" id="so-tu" hidden><div class="bang"><button class="dong">✕</button><div class="noi-dung"></div></div></div>
+<div class="phu" id="thuong" hidden><div class="bang"><div class="noi-dung"></div><button class="nut-lon">Đi chơi tiếp ▶</button></div></div>
+<div class="phu" id="man-dau" hidden style="background:rgba(40,30,20,.12);backdrop-filter:none"><div class="bang"><div class="noi-dung"></div></div></div>
+<div class="phu" id="dang-tai" style="background:#BFE3A0"><div style="text-align:center;font-size:22px;font-weight:800;color:#3B2A1E">🏡 Đang mở thị trấn... <b>0%</b></div></div>
+<canvas id="phao"></canvas>
+
+<script src="tu-vung.js?v=20261111b"></script>
+<script src="thi-tran/the-gioi.js?v=20261113a"></script>
+<script src="thi-tran/loi.js?v=20261113a"></script>
+<script src="thi-tran/am-thanh/danh-sach.js?v=20261113a"></script>
+<script src="thi-tran/tt.js?v=20261113a"></script>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});</script>
+</body>
+</html>

@@ -191,7 +191,7 @@ body.an-viet.t10 :is(.dap-an small,.nhan-dung small){display:none}
   <div id="menu5"></div>
   <button class="lt-nut" id="ve-menu">🏠 Trang chủ</button>
   <div class="tg-hang"><button class="tg-nut tg-365" id="nut-365">📅 365 buổi học<small>Mỗi ngày 1 buổi</small></button>
-  <a class="tg-nut" href="the-gioi.html">🗺️ Thị Trấn Hello<small>Game nhập vai</small></a></div>
+  <a class="tg-nut" href="thi-tran.html">🗺️ Thị Trấn Hello<small>Game nhập vai</small></a></div>
   <div class="khu" id="khu"></div>
   <div class="luoi" id="luoi"></div>
   <div class="thuong-hieu">Chạm vào một chủ đề để học nhé! <button class="pp-link" id="vao-pp">🔒 Phụ huynh</button></div>
@@ -424,7 +424,7 @@ function veMenu5() {
   const on = window.TH ? TH.tuDenHan(99).length : 0, k = MENU5[tuoi].map(m => `<button class="m" data-m="khu" data-k="${m[0]}" style="background:${m[3]}"><b>${m[1]}</b>${m[2]}</button>`).join("");
   $("#menu5").innerHTML = `<button class="m hn" data-m="hn"><b>▶️</b>Học hôm nay<small>Ngày ${tuoi === "5" ? ngayHomNay() : ngayHomNay10()}${tuoi === "10" ? " · Movers" : ""}</small></button>
 <button class="m" data-m="365" style="background:#FFD54F"><b>📅</b>365 buổi</button>
-<a class="m" href="the-gioi.html" style="background:#80CBC4"><b>🏘️</b>Thị Trấn</a>${k}
+<a class="m" href="thi-tran.html" style="background:#80CBC4"><b>🏘️</b>Thị Trấn</a>${k}
 <button class="m" data-m="on" style="background:#B0BEC5"><b>🔁</b>Ôn từ cũ${on ? `<i>${on}</i>` : ""}</button>
 <button class="m" data-m="pp" style="background:#E0E0E0"><b>🔒</b>Phụ huynh</button>`;
 }
